@@ -1,5 +1,9 @@
 # TestPilot QA — AI-Assisted QA Automation Platform
 
+> **Live Demo:** [testpilot-qa-8y7y.netlify.app](https://testpilot-qa-8y7y.netlify.app) · **API:** [testpilot-qa-api-production.up.railway.app](https://testpilot-qa-api-production.up.railway.app) · **Swagger Docs:** [/docs](https://testpilot-qa-api-production.up.railway.app/docs)
+>
+> *Includes a built-in ShopFlow Demo Target with live fault injection — run real Playwright Chromium UI tests & httpx API checks, catch injected bugs with full-page screenshots, and export HTML / JUnit XML reports.*
+
 End-to-end QA automation workbench combining a **Playwright headless Chromium UI runner**, an **httpx multi-assertion API runner**, an **AI-assisted requirement → test case generator**, a built-in **ShopFlow Demo Target with live Fault Injection**, failure screenshot capture, root-cause triage, and CI/CD exports (HTML, JUnit XML, JSON, CSV, GitHub Actions YAML, Pytest).
 
 ---
